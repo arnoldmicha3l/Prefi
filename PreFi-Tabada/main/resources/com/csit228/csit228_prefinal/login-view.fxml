@@ -1,0 +1,64 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.PasswordField?>
+<?import javafx.scene.control.TextField?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.text.Font?>
+
+<AnchorPane fx:id="rootPane"
+            prefHeight="350.0" prefWidth="500.0"
+            xmlns="http://javafx.com/javafx"
+            xmlns:fx="http://javafx.com/fxml"
+            fx:controller="com.csit228.csit228_prefinal.LoginController"
+            style="-fx-background-color: #f7f7f7;">
+
+    <children>
+        <Label layoutX="170.0" layoutY="40.0" text="Login Interface">
+            <font>
+                <Font size="22.0" />
+            </font>
+        </Label>
+
+        <Label layoutX="95.0" layoutY="120.0" text="Username">
+            <font>
+                <Font size="14.0" />
+            </font>
+        </Label>
+
+        <TextField fx:id="txtUsername"
+                   layoutX="190.0" layoutY="115.0"
+                   prefHeight="32.0" prefWidth="190.0"
+                   promptText="Enter username" />
+
+        <Label layoutX="95.0" layoutY="180.0" text="Password">
+            <font>
+                <Font size="14.0" />
+            </font>
+        </Label>
+
+        <PasswordField fx:id="txtPassword"
+                       layoutX="190.0" layoutY="175.0"
+                       prefHeight="32.0" prefWidth="190.0"
+                       promptText="Enter password" />
+
+        <Button layoutX="205.0" layoutY="235.0"
+                mnemonicParsing="false"
+                onAction="#onLoginClick"
+                prefHeight="35.0"
+                prefWidth="90.0"
+                text="Login"
+                style="-fx-background-color: #d9ecff; -fx-border-color: #5aa9ff; -fx-border-radius: 4; -fx-background-radius: 4;" />
+
+        <Label fx:id="lblError"
+               layoutX="145.0" layoutY="290.0"
+               text="Invalid username or password."
+               visible="false"
+               style="-fx-text-fill: red;">
+            <font>
+                <Font size="13.0" />
+            </font>
+        </Label>
+    </children>
+</AnchorPane>

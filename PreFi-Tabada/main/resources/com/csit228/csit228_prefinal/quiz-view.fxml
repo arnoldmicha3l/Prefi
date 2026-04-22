@@ -1,0 +1,79 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.TextArea?>
+<?import javafx.scene.control.TextField?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.text.Font?>
+
+<AnchorPane prefHeight="500.0" prefWidth="700.0"
+            xmlns="http://javafx.com/javafx"
+            xmlns:fx="http://javafx.com/fxml"
+            fx:controller="com.csit228.csit228_prefinal.QuizController"
+            style="-fx-background-color: #f7f7f7;">
+
+    <children>
+        <Button fx:id="btnSaveBack"
+                layoutX="25.0" layoutY="25.0"
+                mnemonicParsing="false"
+                onAction="#onSaveAndBackClick"
+                prefHeight="32.0"
+                prefWidth="110.0"
+                text="Save and Back"
+                style="-fx-background-color: #d9ecff; -fx-border-color: #5aa9ff; -fx-border-radius: 4; -fx-background-radius: 4;" />
+
+        <Label layoutX="265.0" layoutY="32.0" text="Question">
+            <font>
+                <Font size="14.0" />
+            </font>
+        </Label>
+
+        <TextField fx:id="txtItemNumber"
+                   layoutX="325.0" layoutY="27.0"
+                   prefHeight="30.0" prefWidth="45.0" />
+
+        <Label fx:id="lblTotalItems"
+               layoutX="380.0" layoutY="32.0"
+               text="of 0">
+            <font>
+                <Font size="14.0" />
+            </font>
+        </Label>
+
+        <Label fx:id="lblQuestionText"
+               alignment="CENTER"
+               layoutX="90.0" layoutY="105.0"
+               prefHeight="120.0" prefWidth="520.0"
+               text="Question text here"
+               wrapText="true">
+            <font>
+                <Font size="26.0" />
+            </font>
+        </Label>
+
+        <TextArea fx:id="txtAnswer"
+                  layoutX="190.0" layoutY="300.0"
+                  prefHeight="75.0" prefWidth="320.0"
+                  wrapText="true"
+                  promptText="Enter your answer here" />
+
+        <Button fx:id="btnPrevious"
+                layoutX="40.0" layoutY="420.0"
+                mnemonicParsing="false"
+                onAction="#onPreviousClick"
+                prefHeight="35.0"
+                prefWidth="120.0"
+                text="Previous Question"
+                style="-fx-background-color: #efefef; -fx-border-color: #cccccc;" />
+
+        <Button fx:id="btnNext"
+                layoutX="540.0" layoutY="420.0"
+                mnemonicParsing="false"
+                onAction="#onNextClick"
+                prefHeight="35.0"
+                prefWidth="120.0"
+                text="Next Question"
+                style="-fx-background-color: #d9ecff; -fx-border-color: #5aa9ff; -fx-border-radius: 4; -fx-background-radius: 4;" />
+    </children>
+</AnchorPane>
